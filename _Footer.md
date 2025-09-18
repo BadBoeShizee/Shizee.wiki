@@ -1,6 +1,3 @@
-https://hyperfollow.com/shizee70
-
-
 “Seyifunmi Imoleayomide Olaoke, known professionally as Shizee, is a gifted Nigerian musician and songwriter. He's making a name for himself with his unique blend of Afrobeat and contemporary sounds. With a passion for music and creativity! 
 
 
@@ -20,3 +17,4 @@ What’s one of the most memorable moments in your career so far?
 
 Is there anything left on your bucket list as an artist or band?
 "Shizee is a true creative force in the music industry. With his innovative blend of Afrobeat and contemporary sounds, he's crafting a unique sound that's both authentic and captivating. His passion for music shines through in every note,
+* * [About Shizee](https://hyperfollow.com/shizee70)
