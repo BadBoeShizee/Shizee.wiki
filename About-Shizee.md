@@ -1,3 +1,4 @@
+[SHIZEE](https://hyperfollow.com/shizee70)
 
 “Seyifunmi Imoleayomide Olaoke, known professionally as Shizee, is a gifted Nigerian musician and songwriter. He's making a name for himself with his unique blend of Afrobeat and contemporary sounds. With a passion for music and creativity! 
 
